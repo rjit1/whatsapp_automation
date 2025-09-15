@@ -1,0 +1,83 @@
+2025-09-15 15:14:19,027 INFO: [INFO] Starting WhatsApp Catalog Uploader
+2025-09-15 15:14:19,028 INFO: [INFO] Reading data file: e:\catalog_automation\bike-jeep-escooter_products.csv
+2025-09-15 15:14:19,031 INFO: [INFO] Loaded 2 products (CSV schema)
+2025-09-15 15:14:19,032 INFO: [INFO] Downloading image 1 from https://dukaan.b-cdn.net/700x700/webp/media/6a19a40c-4421-4bb4-aa7e-765273608b54.png
+2025-09-15 15:14:19,859 INFO: [SUCCESS] Saved image 1 -> e:\catalog_automation\output\temp_images\1.jpg
+2025-09-15 15:14:19,859 INFO: [INFO] Downloading image 2 from https://dukaan.b-cdn.net/700x700/webp/media/5124f31d-9d1e-43aa-a41f-4a07ec4ccf53.png
+2025-09-15 15:14:20,535 INFO: [SUCCESS] Saved image 2 -> e:\catalog_automation\output\temp_images\2.jpg
+2025-09-15 15:14:20,536 INFO: [INFO] Downloading image 3 from https://dukaan.b-cdn.net/700x700/webp/media/84d0bebd-bb53-4dbf-aa1f-ea040ae0427f.png
+2025-09-15 15:14:21,009 INFO: [SUCCESS] Saved image 3 -> e:\catalog_automation\output\temp_images\3.jpg
+2025-09-15 15:14:21,010 INFO: [INFO] Downloading image 4 from https://dukaan.b-cdn.net/700x700/webp/media/89ff3edf-ef23-4729-bc10-246fde656666.png
+2025-09-15 15:14:21,477 INFO: [SUCCESS] Saved image 4 -> e:\catalog_automation\output\temp_images\4.jpg
+2025-09-15 15:14:21,478 INFO: [INFO] Downloading image 5 from https://dukaan.b-cdn.net/700x700/webp/media/4e42552a-8a3c-4626-9f80-5edef3abfe6f.png
+2025-09-15 15:14:21,982 INFO: [SUCCESS] Saved image 5 -> e:\catalog_automation\output\temp_images\5.jpg
+2025-09-15 15:14:21,983 INFO: [INFO] Downloading image 6 from https://dukaan.b-cdn.net/700x700/webp/media/46cd5d92-213d-4866-90e3-25664402963b.png
+2025-09-15 15:14:22,557 INFO: [SUCCESS] Saved image 6 -> e:\catalog_automation\output\temp_images\6.jpg
+2025-09-15 15:14:22,558 INFO: [INFO] Downloading image 7 from https://dukaan.b-cdn.net/700x700/webp/media/67983352-05ab-4216-aef6-d0de5f8db504.png
+2025-09-15 15:14:23,019 INFO: [SUCCESS] Saved image 7 -> e:\catalog_automation\output\temp_images\7.jpg
+2025-09-15 15:14:23,019 INFO: [INFO] Downloading image 8 from https://dukaan.b-cdn.net/700x700/webp/media/91897600-72a8-4567-be9b-e780ddfd6be9.png
+2025-09-15 15:14:23,715 INFO: [SUCCESS] Saved image 8 -> e:\catalog_automation\output\temp_images\8.jpg
+2025-09-15 15:14:23,716 INFO: [INFO] Downloading image 9 from https://dukaan.b-cdn.net/700x700/webp/media/65018210-e512-4e45-afd7-378e0d2955eb.png
+2025-09-15 15:14:24,250 INFO: [SUCCESS] Saved image 9 -> e:\catalog_automation\output\temp_images\9.jpg
+2025-09-15 15:14:24,252 INFO: [INFO] Downloading image 10 from https://dukaan.b-cdn.net/700x700/webp/media/e8c12051-9a9c-40a0-b798-f5f6a8edb733.png
+2025-09-15 15:14:24,750 INFO: [SUCCESS] Saved image 10 -> e:\catalog_automation\output\temp_images\10.jpg
+2025-09-15 15:14:24,753 INFO: [INFO] Launching browser
+2025-09-15 15:14:25,714 INFO: [INFO] Opening WhatsApp Web
+2025-09-15 15:14:26,487 INFO: [INFO] Please scan the QR code. Waiting for WhatsApp to be ready...
+2025-09-15 15:14:26,712 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 15:14:37,264 INFO: [SUCCESS] Login detected
+2025-09-15 15:14:37,264 INFO: [INFO] Navigating to Catalog (waiting on Tools)
+2025-09-15 15:15:03,929 INFO: [SUCCESS] Catalog add form opened
+2025-09-15 15:15:08,394 INFO: [INFO] Entering pre-shortened URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 15:15:08,412 INFO: [INFO] Found 'Link (optional)' label
+2025-09-15 15:15:08,436 INFO: [INFO] Found Link field using role selector
+2025-09-15 15:15:08,453 INFO: [INFO] Method 3 (Role + paragraph) - Entering URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 15:15:13,934 INFO: [INFO] Method 3 (Role + paragraph) - Result: 'https://tinyurl.com/ride-on-scooter' (success: True)
+2025-09-15 15:15:14,494 INFO: [INFO] Committed by clicking Description field
+2025-09-15 15:15:14,800 INFO: [SUCCESS] Method 3 - URL successfully entered
+2025-09-15 15:15:14,800 INFO: [SUCCESS] Link field filled successfully
+2025-09-15 15:15:18,322 INFO: [INFO] Direct radio not found, trying country field approach
+2025-09-15 15:15:18,348 INFO: [INFO] Found country field, clicking to open selection
+2025-09-15 15:15:19,477 INFO: [INFO] Found India radio button, selecting
+2025-09-15 15:15:21,097 INFO: [INFO] Clicked Save in country modal
+2025-09-15 15:15:21,097 INFO: [INFO] Country selected via modal: India
+2025-09-15 15:15:24,921 INFO: [INFO] Saving product to catalog
+2025-09-15 15:15:29,952 WARNING: [WARN] Could not find Save button, proceeding to 'Add to catalog'
+2025-09-15 15:15:35,915 INFO: [INFO] Clicked 'Add to catalog' button using selector: xpath=/html/body/div[1]/div/div[1]/div[3]/div/div[...
+2025-09-15 15:15:35,916 INFO: [INFO] Waiting for product to be saved...
+2025-09-15 15:15:41,960 INFO: [INFO] Product save success detected
+2025-09-15 15:15:49,974 WARNING: [WARN] Did not detect return to catalog list, proceeding anyway
+2025-09-15 15:15:50,989 INFO: [INFO] Waiting for return to catalog list...
+2025-09-15 15:16:15,032 INFO: [INFO] Confirmed return to catalog list - 'Add new item' button is visible
+2025-09-15 15:16:16,039 INFO: [INFO] Ready for next product
+2025-09-15 15:16:16,040 INFO: [SUCCESS] Product 1 uploaded: Gurtoy Battery Operated Foot Accelerator Ride-On Scooter
+2025-09-15 15:16:16,550 INFO: [INFO] Preparing to add product 2 - clicking 'Add new item'
+2025-09-15 15:16:17,631 INFO: [INFO] Clicked 'Add new item' for product 2
+2025-09-15 15:16:27,672 WARNING: [WARN] Failed to click 'Add new item' with primary method: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_role("textbox", name="Name").first to be visible
+
+2025-09-15 15:16:28,947 INFO: [INFO] Clicked 'Add new item' using fallback method for product 2
+2025-09-15 15:16:33,218 INFO: [INFO] Entering pre-shortened URL: https://tinyurl.com/ride-on-police (length: 34)
+2025-09-15 15:16:33,237 INFO: [INFO] Found 'Link (optional)' label
+2025-09-15 15:16:33,257 INFO: [INFO] Found Link field using role selector
+2025-09-15 15:16:33,262 INFO: [INFO] Method 3 (Role + paragraph) - Entering URL: https://tinyurl.com/ride-on-police (length: 34)
+2025-09-15 15:16:38,682 INFO: [INFO] Method 3 (Role + paragraph) - Result: 'https://https://tinyurl.com/ride-on-police' (success: True)
+2025-09-15 15:16:39,269 INFO: [INFO] Committed by clicking Description field
+2025-09-15 15:16:39,579 INFO: [SUCCESS] Method 3 - URL successfully entered
+2025-09-15 15:16:39,580 INFO: [SUCCESS] Link field filled successfully
+2025-09-15 15:16:43,114 INFO: [INFO] Direct radio not found, trying country field approach
+2025-09-15 15:16:43,135 INFO: [INFO] Found country field, clicking to open selection
+2025-09-15 15:16:44,284 INFO: [INFO] Found India radio button, selecting
+2025-09-15 15:16:45,881 INFO: [INFO] Clicked Save in country modal
+2025-09-15 15:16:45,882 INFO: [INFO] Country selected via modal: India
+2025-09-15 15:16:50,424 INFO: [INFO] Saving product to catalog
+2025-09-15 15:16:51,065 WARNING: [WARN] Could not find Save button, proceeding to 'Add to catalog'
+2025-09-15 15:16:51,071 ERROR: [ERROR] Save flow failed: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 15:16:51,077 ERROR: [ERROR] All save methods failed - product may not be saved
+2025-09-15 15:16:51,078 INFO: [INFO] Waiting for return to catalog list...
+2025-09-15 15:16:51,096 WARNING: [WARN] Could not confirm return to catalog list within 8s, proceeding anyway
+2025-09-15 15:16:51,100 WARNING: [WARN] Error during catalog return wait: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 15:16:51,105 WARNING: [INFO] Retry for product 2 after error: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 15:16:51,109 ERROR: [ERROR] Product 2 failed: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 15:16:51,183 ERROR: [ERROR] Failed to save screenshot e:\catalog_automation\output\screenshots\product_2_error.png: Page.screenshot: Target page, context or browser has been closed

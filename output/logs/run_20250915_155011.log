@@ -1,0 +1,30 @@
+2025-09-15 15:50:11,747 INFO: [INFO] Starting WhatsApp Catalog Uploader
+2025-09-15 15:50:11,748 INFO: [INFO] Reading data file: e:\catalog_automation\bike-jeep-escooter_products.csv
+2025-09-15 15:50:11,753 INFO: [INFO] Loaded 2 products (CSV schema)
+2025-09-15 15:50:11,754 INFO: [INFO] Downloading image 1 from https://dukaan.b-cdn.net/700x700/webp/media/6a19a40c-4421-4bb4-aa7e-765273608b54.png
+2025-09-15 15:50:12,823 INFO: [SUCCESS] Saved image 1 -> e:\catalog_automation\output\temp_images\1.jpg
+2025-09-15 15:50:12,824 INFO: [INFO] Downloading image 2 from https://dukaan.b-cdn.net/700x700/webp/media/5124f31d-9d1e-43aa-a41f-4a07ec4ccf53.png
+2025-09-15 15:50:13,609 INFO: [SUCCESS] Saved image 2 -> e:\catalog_automation\output\temp_images\2.jpg
+2025-09-15 15:50:13,610 INFO: [INFO] Downloading image 3 from https://dukaan.b-cdn.net/700x700/webp/media/84d0bebd-bb53-4dbf-aa1f-ea040ae0427f.png
+2025-09-15 15:50:14,205 INFO: [SUCCESS] Saved image 3 -> e:\catalog_automation\output\temp_images\3.jpg
+2025-09-15 15:50:14,206 INFO: [INFO] Downloading image 4 from https://dukaan.b-cdn.net/700x700/webp/media/89ff3edf-ef23-4729-bc10-246fde656666.png
+2025-09-15 15:50:15,043 INFO: [SUCCESS] Saved image 4 -> e:\catalog_automation\output\temp_images\4.jpg
+2025-09-15 15:50:15,045 INFO: [INFO] Downloading image 5 from https://dukaan.b-cdn.net/700x700/webp/media/4e42552a-8a3c-4626-9f80-5edef3abfe6f.png
+2025-09-15 15:50:15,703 INFO: [SUCCESS] Saved image 5 -> e:\catalog_automation\output\temp_images\5.jpg
+2025-09-15 15:50:15,704 INFO: [INFO] Downloading image 6 from https://dukaan.b-cdn.net/700x700/webp/media/46cd5d92-213d-4866-90e3-25664402963b.png
+2025-09-15 15:50:16,589 INFO: [SUCCESS] Saved image 6 -> e:\catalog_automation\output\temp_images\6.jpg
+2025-09-15 15:50:16,590 INFO: [INFO] Downloading image 7 from https://dukaan.b-cdn.net/700x700/webp/media/67983352-05ab-4216-aef6-d0de5f8db504.png
+2025-09-15 15:50:17,455 INFO: [SUCCESS] Saved image 7 -> e:\catalog_automation\output\temp_images\7.jpg
+2025-09-15 15:50:17,455 INFO: [INFO] Downloading image 8 from https://dukaan.b-cdn.net/700x700/webp/media/91897600-72a8-4567-be9b-e780ddfd6be9.png
+2025-09-15 15:50:18,279 INFO: [SUCCESS] Saved image 8 -> e:\catalog_automation\output\temp_images\8.jpg
+2025-09-15 15:50:18,280 INFO: [INFO] Downloading image 9 from https://dukaan.b-cdn.net/700x700/webp/media/65018210-e512-4e45-afd7-378e0d2955eb.png
+2025-09-15 15:50:19,042 INFO: [SUCCESS] Saved image 9 -> e:\catalog_automation\output\temp_images\9.jpg
+2025-09-15 15:50:19,043 INFO: [INFO] Downloading image 10 from https://dukaan.b-cdn.net/700x700/webp/media/e8c12051-9a9c-40a0-b798-f5f6a8edb733.png
+2025-09-15 15:50:19,883 INFO: [SUCCESS] Saved image 10 -> e:\catalog_automation\output\temp_images\10.jpg
+2025-09-15 15:50:19,887 INFO: [INFO] Launching browser
+2025-09-15 15:50:20,910 INFO: [INFO] Opening WhatsApp Web
+2025-09-15 15:50:21,703 INFO: [INFO] Please scan the QR code. Waiting for WhatsApp to be ready...
+2025-09-15 15:50:21,915 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 15:50:32,206 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 15:50:37,664 INFO: [SUCCESS] Login detected
+2025-09-15 15:50:37,665 INFO: [INFO] Navigating to Catalog (waiting on Tools)

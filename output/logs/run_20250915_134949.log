@@ -1,0 +1,67 @@
+2025-09-15 13:49:49,712 INFO: [INFO] Starting WhatsApp Catalog Uploader
+2025-09-15 13:49:49,712 INFO: [INFO] Reading data file: e:\catalog_automation\bike-jeep-escooter_products.csv
+2025-09-15 13:49:49,720 INFO: [INFO] Loaded 5 products (CSV schema)
+2025-09-15 13:49:49,721 INFO: [INFO] Downloading image 1 from https://dukaan.b-cdn.net/700x700/webp/media/6a19a40c-4421-4bb4-aa7e-765273608b54.png
+2025-09-15 13:49:50,500 INFO: [SUCCESS] Saved image 1 -> e:\catalog_automation\output\temp_images\1.jpg
+2025-09-15 13:49:50,501 INFO: [INFO] Downloading image 2 from https://dukaan.b-cdn.net/700x700/webp/media/5124f31d-9d1e-43aa-a41f-4a07ec4ccf53.png
+2025-09-15 13:49:51,155 INFO: [SUCCESS] Saved image 2 -> e:\catalog_automation\output\temp_images\2.jpg
+2025-09-15 13:49:51,156 INFO: [INFO] Downloading image 3 from https://dukaan.b-cdn.net/700x700/webp/media/84d0bebd-bb53-4dbf-aa1f-ea040ae0427f.png
+2025-09-15 13:49:51,774 INFO: [SUCCESS] Saved image 3 -> e:\catalog_automation\output\temp_images\3.jpg
+2025-09-15 13:49:51,774 INFO: [INFO] Downloading image 4 from https://dukaan.b-cdn.net/700x700/webp/media/89ff3edf-ef23-4729-bc10-246fde656666.png
+2025-09-15 13:49:52,451 INFO: [SUCCESS] Saved image 4 -> e:\catalog_automation\output\temp_images\4.jpg
+2025-09-15 13:49:52,451 INFO: [INFO] Downloading image 5 from https://dukaan.b-cdn.net/700x700/webp/media/4e42552a-8a3c-4626-9f80-5edef3abfe6f.png
+2025-09-15 13:49:52,913 INFO: [SUCCESS] Saved image 5 -> e:\catalog_automation\output\temp_images\5.jpg
+2025-09-15 13:49:52,914 INFO: [INFO] Downloading image 6 from https://dukaan.b-cdn.net/700x700/webp/media/46cd5d92-213d-4866-90e3-25664402963b.png
+2025-09-15 13:49:53,403 INFO: [SUCCESS] Saved image 6 -> e:\catalog_automation\output\temp_images\6.jpg
+2025-09-15 13:49:53,404 INFO: [INFO] Downloading image 7 from https://dukaan.b-cdn.net/700x700/webp/media/67983352-05ab-4216-aef6-d0de5f8db504.png
+2025-09-15 13:49:53,901 INFO: [SUCCESS] Saved image 7 -> e:\catalog_automation\output\temp_images\7.jpg
+2025-09-15 13:49:53,902 INFO: [INFO] Downloading image 8 from https://dukaan.b-cdn.net/700x700/webp/media/91897600-72a8-4567-be9b-e780ddfd6be9.png
+2025-09-15 13:49:54,387 INFO: [SUCCESS] Saved image 8 -> e:\catalog_automation\output\temp_images\8.jpg
+2025-09-15 13:49:54,388 INFO: [INFO] Downloading image 9 from https://dukaan.b-cdn.net/700x700/webp/media/65018210-e512-4e45-afd7-378e0d2955eb.png
+2025-09-15 13:49:54,880 INFO: [SUCCESS] Saved image 9 -> e:\catalog_automation\output\temp_images\9.jpg
+2025-09-15 13:49:54,881 INFO: [INFO] Downloading image 10 from https://dukaan.b-cdn.net/700x700/webp/media/e8c12051-9a9c-40a0-b798-f5f6a8edb733.png
+2025-09-15 13:49:55,391 INFO: [SUCCESS] Saved image 10 -> e:\catalog_automation\output\temp_images\10.jpg
+2025-09-15 13:49:55,393 INFO: [INFO] Downloading image 11 from https://dukaan.b-cdn.net/700x700/webp/media/7b9a679f-45cf-4400-8213-1eb511634b1c.png
+2025-09-15 13:49:55,903 INFO: [SUCCESS] Saved image 11 -> e:\catalog_automation\output\temp_images\11.jpg
+2025-09-15 13:49:55,904 INFO: [INFO] Downloading image 12 from https://dukaan.b-cdn.net/700x700/webp/media/523e2fbd-c5c5-412c-9e60-60cb581da4b5.png
+2025-09-15 13:49:56,393 INFO: [SUCCESS] Saved image 12 -> e:\catalog_automation\output\temp_images\12.jpg
+2025-09-15 13:49:56,393 INFO: [INFO] Downloading image 13 from https://dukaan.b-cdn.net/700x700/webp/media/449343ac-8f5a-4108-b1c2-c5c13b7ba42a.png
+2025-09-15 13:49:56,885 INFO: [SUCCESS] Saved image 13 -> e:\catalog_automation\output\temp_images\13.jpg
+2025-09-15 13:49:56,887 INFO: [INFO] Downloading image 14 from https://dukaan.b-cdn.net/700x700/webp/media/c2c3fadf-41ee-4539-84b1-08cef988f640.png
+2025-09-15 13:49:57,447 INFO: [SUCCESS] Saved image 14 -> e:\catalog_automation\output\temp_images\14.jpg
+2025-09-15 13:49:57,447 INFO: [INFO] Downloading image 15 from https://dukaan.b-cdn.net/700x700/webp/media/aea3fa34-ab9a-4a80-9be8-5c393c548eb5.png
+2025-09-15 13:49:58,006 INFO: [SUCCESS] Saved image 15 -> e:\catalog_automation\output\temp_images\15.jpg
+2025-09-15 13:49:58,007 INFO: [INFO] Downloading image 16 from https://dukaan.b-cdn.net/700x700/webp/media/1b5085b0-e577-4d9e-b14a-d5b2666362c7.png
+2025-09-15 13:49:58,565 INFO: [SUCCESS] Saved image 16 -> e:\catalog_automation\output\temp_images\16.jpg
+2025-09-15 13:49:58,566 INFO: [INFO] Downloading image 17 from https://dukaan.b-cdn.net/700x700/webp/media/5dd6ed89-455f-4673-a17d-0135cc4d8454.png
+2025-09-15 13:49:59,102 INFO: [SUCCESS] Saved image 17 -> e:\catalog_automation\output\temp_images\17.jpg
+2025-09-15 13:49:59,103 INFO: [INFO] Downloading image 18 from https://dukaan.b-cdn.net/700x700/webp/media/90c48e2d-8779-48bc-98b1-a3f6a2380fdf.png
+2025-09-15 13:50:00,167 INFO: [SUCCESS] Saved image 18 -> e:\catalog_automation\output\temp_images\18.jpg
+2025-09-15 13:50:00,168 INFO: [INFO] Downloading image 19 from https://dukaan.b-cdn.net/700x700/webp/media/f37adcb7-1443-416a-85a4-d476b24dd516.png
+2025-09-15 13:50:00,714 INFO: [SUCCESS] Saved image 19 -> e:\catalog_automation\output\temp_images\19.jpg
+2025-09-15 13:50:00,715 INFO: [INFO] Downloading image 20 from https://dukaan.b-cdn.net/700x700/webp/media/3bb14dd8-896a-40d0-af6f-f9aa8a087c02.png
+2025-09-15 13:50:01,374 INFO: [SUCCESS] Saved image 20 -> e:\catalog_automation\output\temp_images\20.jpg
+2025-09-15 13:50:01,375 INFO: [INFO] Downloading image 21 from https://dukaan.b-cdn.net/700x700/webp/media/88885ebf-3513-42dd-b7f6-95d7cd62df16.png
+2025-09-15 13:50:02,106 INFO: [SUCCESS] Saved image 21 -> e:\catalog_automation\output\temp_images\21.jpg
+2025-09-15 13:50:02,108 INFO: [INFO] LLM enabled: gemini-2.5-flash
+2025-09-15 13:50:02,108 INFO: [INFO] Launching browser
+2025-09-15 13:50:03,170 INFO: [INFO] Opening WhatsApp Web
+2025-09-15 13:50:03,901 INFO: [INFO] Please scan the QR code. Waiting for WhatsApp to be ready...
+2025-09-15 13:50:04,147 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 13:50:14,377 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 13:50:18,745 INFO: [SUCCESS] Login detected
+2025-09-15 13:50:18,745 INFO: [INFO] Navigating to Catalog (waiting on Tools)
+2025-09-15 13:50:47,426 INFO: [SUCCESS] Catalog add form opened
+2025-09-15 13:50:52,212 INFO: [INFO] Entering pre-shortened URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 13:50:52,223 INFO: [INFO] Found 'Link (optional)' label
+2025-09-15 13:50:52,268 INFO: [INFO] Found Link field using role selector
+2025-09-15 13:50:52,289 INFO: [INFO] Method 3 (Role + paragraph) - Entering URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 13:50:57,862 INFO: [INFO] Method 3 (Role + paragraph) - Result: 'https://tinyurl.com/ride-on-scooter' (success: True)
+2025-09-15 13:50:58,447 INFO: [INFO] Committed by clicking Description field
+2025-09-15 13:50:58,768 INFO: [SUCCESS] Method 3 - URL successfully entered
+2025-09-15 13:50:58,769 INFO: [SUCCESS] Link field filled successfully
+2025-09-15 13:51:04,615 WARNING: [WARN] Country of origin not set; proceeding
+2025-09-15 13:51:09,716 INFO: [SUCCESS] Product 1 uploaded: Gurtoy Battery Operated Foot Accelerator Ride-On Scooter
+2025-09-15 13:51:14,598 WARNING: [INFO] Retry for product 2 after error: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 13:51:14,603 ERROR: [ERROR] Product 2 failed: Page.wait_for_timeout: Target page, context or browser has been closed
+2025-09-15 13:51:14,799 ERROR: [ERROR] Failed to save screenshot e:\catalog_automation\output\screenshots\product_2_error.png: Page.screenshot: Target page, context or browser has been closed

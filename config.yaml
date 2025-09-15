@@ -1,0 +1,26 @@
+excel_path: "e:/catalog_automation/bike-jeep-escooter_products.csv"
+product_cap: 2
+
+delays:
+  type_min: 0.3
+  type_max: 0.8
+  between_products_min: 0.5
+  between_products_max: 1.0
+  retry_backoff_min: 2.0
+  retry_backoff_max: 4.0
+
+output:
+  base_dir: "e:/catalog_automation/output"
+  screenshots_dir: "e:/catalog_automation/output/screenshots"
+  logs_dir: "e:/catalog_automation/output/logs"
+  reports_dir: "e:/catalog_automation/output/reports"
+
+browser:
+  viewport_width: 1280
+  viewport_height: 800
+  headless: false
+
+llm:
+  enabled: false
+  model: gemini-2.5-flash
+  api_key: "AIzaSyCNq8e3TJ2YqjitCnjaWyJjDy4zcEOjacQ"

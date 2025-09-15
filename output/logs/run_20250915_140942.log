@@ -1,0 +1,54 @@
+2025-09-15 14:09:42,546 INFO: [INFO] Starting WhatsApp Catalog Uploader
+2025-09-15 14:09:42,547 INFO: [INFO] Reading data file: e:\catalog_automation\bike-jeep-escooter_products.csv
+2025-09-15 14:09:42,555 INFO: [INFO] Loaded 2 products (CSV schema)
+2025-09-15 14:09:42,556 INFO: [INFO] Downloading image 1 from https://dukaan.b-cdn.net/700x700/webp/media/6a19a40c-4421-4bb4-aa7e-765273608b54.png
+2025-09-15 14:09:43,445 INFO: [SUCCESS] Saved image 1 -> e:\catalog_automation\output\temp_images\1.jpg
+2025-09-15 14:09:43,446 INFO: [INFO] Downloading image 2 from https://dukaan.b-cdn.net/700x700/webp/media/5124f31d-9d1e-43aa-a41f-4a07ec4ccf53.png
+2025-09-15 14:09:44,168 INFO: [SUCCESS] Saved image 2 -> e:\catalog_automation\output\temp_images\2.jpg
+2025-09-15 14:09:44,169 INFO: [INFO] Downloading image 3 from https://dukaan.b-cdn.net/700x700/webp/media/84d0bebd-bb53-4dbf-aa1f-ea040ae0427f.png
+2025-09-15 14:09:44,633 INFO: [SUCCESS] Saved image 3 -> e:\catalog_automation\output\temp_images\3.jpg
+2025-09-15 14:09:44,633 INFO: [INFO] Downloading image 4 from https://dukaan.b-cdn.net/700x700/webp/media/89ff3edf-ef23-4729-bc10-246fde656666.png
+2025-09-15 14:09:45,098 INFO: [SUCCESS] Saved image 4 -> e:\catalog_automation\output\temp_images\4.jpg
+2025-09-15 14:09:45,099 INFO: [INFO] Downloading image 5 from https://dukaan.b-cdn.net/700x700/webp/media/4e42552a-8a3c-4626-9f80-5edef3abfe6f.png
+2025-09-15 14:09:45,616 INFO: [SUCCESS] Saved image 5 -> e:\catalog_automation\output\temp_images\5.jpg
+2025-09-15 14:09:45,617 INFO: [INFO] Downloading image 6 from https://dukaan.b-cdn.net/700x700/webp/media/46cd5d92-213d-4866-90e3-25664402963b.png
+2025-09-15 14:09:46,150 INFO: [SUCCESS] Saved image 6 -> e:\catalog_automation\output\temp_images\6.jpg
+2025-09-15 14:09:46,150 INFO: [INFO] Downloading image 7 from https://dukaan.b-cdn.net/700x700/webp/media/67983352-05ab-4216-aef6-d0de5f8db504.png
+2025-09-15 14:09:46,610 INFO: [SUCCESS] Saved image 7 -> e:\catalog_automation\output\temp_images\7.jpg
+2025-09-15 14:09:46,611 INFO: [INFO] Downloading image 8 from https://dukaan.b-cdn.net/700x700/webp/media/91897600-72a8-4567-be9b-e780ddfd6be9.png
+2025-09-15 14:09:47,142 INFO: [SUCCESS] Saved image 8 -> e:\catalog_automation\output\temp_images\8.jpg
+2025-09-15 14:09:47,143 INFO: [INFO] Downloading image 9 from https://dukaan.b-cdn.net/700x700/webp/media/65018210-e512-4e45-afd7-378e0d2955eb.png
+2025-09-15 14:09:47,608 INFO: [SUCCESS] Saved image 9 -> e:\catalog_automation\output\temp_images\9.jpg
+2025-09-15 14:09:47,608 INFO: [INFO] Downloading image 10 from https://dukaan.b-cdn.net/700x700/webp/media/e8c12051-9a9c-40a0-b798-f5f6a8edb733.png
+2025-09-15 14:09:48,082 INFO: [SUCCESS] Saved image 10 -> e:\catalog_automation\output\temp_images\10.jpg
+2025-09-15 14:09:48,084 INFO: [INFO] LLM enabled: gemini-2.5-flash
+2025-09-15 14:09:48,084 INFO: [INFO] Launching browser
+2025-09-15 14:09:48,953 INFO: [INFO] Opening WhatsApp Web
+2025-09-15 14:09:49,704 INFO: [INFO] Please scan the QR code. Waiting for WhatsApp to be ready...
+2025-09-15 14:09:49,921 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 14:10:00,309 INFO: [INFO] Waiting for WhatsApp to become ready after QR scan...
+2025-09-15 14:10:01,486 INFO: [SUCCESS] Login detected
+2025-09-15 14:10:01,487 INFO: [INFO] Navigating to Catalog (waiting on Tools)
+2025-09-15 14:10:29,210 INFO: [SUCCESS] Catalog add form opened
+2025-09-15 14:10:34,093 INFO: [INFO] Entering pre-shortened URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 14:10:34,104 INFO: [INFO] Found 'Link (optional)' label
+2025-09-15 14:10:34,124 INFO: [INFO] Found Link field using role selector
+2025-09-15 14:10:34,131 INFO: [INFO] Method 3 (Role + paragraph) - Entering URL: https://tinyurl.com/ride-on-scooter (length: 35)
+2025-09-15 14:10:39,596 INFO: [INFO] Method 3 (Role + paragraph) - Result: 'https://tinyurl.com/ride-on-scooter' (success: True)
+2025-09-15 14:10:40,187 INFO: [INFO] Committed by clicking Description field
+2025-09-15 14:10:40,505 INFO: [SUCCESS] Method 3 - URL successfully entered
+2025-09-15 14:10:40,506 INFO: [SUCCESS] Link field filled successfully
+2025-09-15 14:10:46,332 INFO: [INFO] Direct radio not found, trying country field approach
+2025-09-15 14:10:46,391 INFO: [INFO] Found country field, clicking to open selection
+2025-09-15 14:10:47,523 INFO: [INFO] Found India radio button, selecting
+2025-09-15 14:10:49,136 INFO: [INFO] Clicked Save in country modal
+2025-09-15 14:10:49,138 INFO: [INFO] Country selected via modal: India
+2025-09-15 14:10:53,616 INFO: [INFO] Saving product to catalog
+2025-09-15 14:11:23,623 ERROR: [ERROR] Save flow failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name=re.compile(r"Save", re.IGNORECASE)).first
+
+2025-09-15 14:11:23,685 INFO: [INFO] Emergency fallback: clicked any catalog button
+2025-09-15 14:12:20,521 WARNING: [WARN] Could not confirm return to catalog list, trying navigation
+2025-09-15 14:12:20,530 ERROR: [ERROR] Failed to navigate back to catalog: Locator.click: Target page, context or browser has been closed
+2025-09-15 14:12:20,531 INFO: [SUCCESS] Product 1 uploaded: Gurtoy Battery Operated Foot Accelerator Ride-On Scooter

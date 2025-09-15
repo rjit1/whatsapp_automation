@@ -1,0 +1,24 @@
+# Configuration for WhatsApp Catalog Uploader
+excel_path: "e:/catalog_automation/products.xlsx"
+product_cap: 50
+# Human-like randomized delays (seconds)
+delays:
+  type_min: 0.3
+  type_max: 0.8
+  form_pause_min: 1.0
+  form_pause_max: 2.0
+  between_products_min: 1.0
+  between_products_max: 3.0
+  retry_backoff_min: 2.0
+  retry_backoff_max: 4.0
+# Output directories (created if missing)
+output:
+  base_dir: "e:/catalog_automation/output"
+  screenshots_dir: "e:/catalog_automation/output/screenshots"
+  logs_dir: "e:/catalog_automation/output/logs"
+  reports_dir: "e:/catalog_automation/output/reports"
+# Browser settings
+browser:
+  viewport_width: 1280
+  viewport_height: 800
+  headless: false

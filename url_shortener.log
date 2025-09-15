@@ -1,0 +1,111 @@
+2025-09-15 13:05:38,223 INFO: [INFO] Starting URL Shortener Script
+2025-09-15 13:05:38,223 INFO: [INFO] Input file: gurtoys_bikes_jeeps_scooters_clean_optimized - gurtoys_bikes_jeeps_scooters_clean_optimized.csv.csv
+2025-09-15 13:05:38,224 INFO: [INFO] Output file: Auto-generated
+2025-09-15 13:05:38,225 INFO: [INFO] Reading CSV file: gurtoys_bikes_jeeps_scooters_clean_optimized - gurtoys_bikes_jeeps_scooters_clean_optimized.csv.csv
+2025-09-15 13:05:38,230 INFO: [INFO] Found URL column: '﻿"url"'
+2025-09-15 13:05:38,230 INFO: [INFO] Total rows to process: 33
+2025-09-15 13:05:38,235 INFO: [INFO] Processing row 1/33: https://thegurtoys.com/products/gurtoy-battery-ope...
+2025-09-15 13:05:39,503 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-battery-ope... -> https://tinyurl.com/gurtoy-battery-opera
+2025-09-15 13:05:39,505 INFO: [SUCCESS] Row 1: https://tinyurl.com/gurtoy-battery-opera
+2025-09-15 13:05:40,507 INFO: [INFO] Processing row 2/33: https://thegurtoys.com/products/gurtoy-battery-ope...
+2025-09-15 13:05:40,917 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-battery-ope... -> https://tinyurl.com/gurtoy-police-style
+2025-09-15 13:05:40,918 INFO: [SUCCESS] Row 2: https://tinyurl.com/gurtoy-police-style
+2025-09-15 13:05:41,919 INFO: [INFO] Processing row 3/33: https://thegurtoys.com/products/gurtoy-electric-ba...
+2025-09-15 13:05:42,890 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-electric-ba... -> https://tinyurl.com/gurtoy-electric-ride
+2025-09-15 13:05:42,891 INFO: [SUCCESS] Row 3: https://tinyurl.com/gurtoy-electric-ride
+2025-09-15 13:05:43,892 INFO: [INFO] Processing row 4/33: https://thegurtoys.com/products/gurtoy-electric-bu...
+2025-09-15 13:05:50,057 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-electric-bu... -> https://tinyurl.com/gurtoy-electric-bull
+2025-09-15 13:05:50,058 INFO: [SUCCESS] Row 4: https://tinyurl.com/gurtoy-electric-bull
+2025-09-15 13:05:51,059 INFO: [INFO] Processing row 5/33: https://thegurtoys.com/products/gurtoy-electric-je...
+2025-09-15 13:05:51,902 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-electric-je... -> https://tinyurl.com/gurtoy-electric-pink
+2025-09-15 13:05:51,903 INFO: [SUCCESS] Row 5: https://tinyurl.com/gurtoy-electric-pink
+2025-09-15 13:05:52,904 INFO: [INFO] Processing row 6/33: https://thegurtoys.com/products/gurtoy-electric-ri...
+2025-09-15 13:05:53,441 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-electric-ri... -> https://tinyurl.com/gurtoy-electric-rid
+2025-09-15 13:05:53,441 INFO: [SUCCESS] Row 6: https://tinyurl.com/gurtoy-electric-rid
+2025-09-15 13:05:54,443 INFO: [INFO] Processing row 7/33: https://thegurtoys.com/products/gurtoy-electric-ri...
+2025-09-15 13:05:54,871 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:05:54,873 WARNING: [WARN] Row 7: Using original URL due to shortening failure
+2025-09-15 13:05:55,874 INFO: [INFO] Processing row 8/33: https://thegurtoys.com/products/gurtoy-2188-electr...
+2025-09-15 13:05:56,509 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-2188-electr... -> https://tinyurl.com/gurtoy-2188-electric
+2025-09-15 13:05:56,510 INFO: [SUCCESS] Row 8: https://tinyurl.com/gurtoy-2188-electric
+2025-09-15 13:05:57,511 INFO: [INFO] Processing row 9/33: https://thegurtoys.com/products/gurtoy-4x4-electri...
+2025-09-15 13:05:58,154 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["The Alias format is invalid."]}
+2025-09-15 13:05:58,156 WARNING: [WARN] Row 9: Using original URL due to shortening failure
+2025-09-15 13:05:59,158 INFO: [INFO] Processing row 10/33: https://thegurtoys.com/products/gurtoy-kids-batter...
+2025-09-15 13:05:59,684 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["The Alias format is invalid."]}
+2025-09-15 13:05:59,686 WARNING: [WARN] Row 10: Using original URL due to shortening failure
+2025-09-15 13:06:00,687 INFO: [INFO] Processing row 11/33: https://thegurtoys.com/products/gurtoy-kids-electr...
+2025-09-15 13:06:01,322 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-kids-electr... -> https://tinyurl.com/gurtoy-kids-electric
+2025-09-15 13:06:01,324 INFO: [SUCCESS] Row 11: https://tinyurl.com/gurtoy-kids-electric
+2025-09-15 13:06:02,325 INFO: [INFO] Processing row 12/33: https://thegurtoys.com/products/gurtoy-888-battery...
+2025-09-15 13:06:02,857 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-888-battery... -> https://tinyurl.com/gurtoy-888-battery-o
+2025-09-15 13:06:02,858 INFO: [SUCCESS] Row 12: https://tinyurl.com/gurtoy-888-battery-o
+2025-09-15 13:06:03,860 INFO: [INFO] Processing row 13/33: https://thegurtoys.com/products/gurtoy-kids-electr...
+2025-09-15 13:06:04,292 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:04,293 WARNING: [WARN] Row 13: Using original URL due to shortening failure
+2025-09-15 13:06:05,295 INFO: [INFO] Processing row 14/33: https://thegurtoys.com/products/kids-jeep-style-12...
+2025-09-15 13:06:05,828 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/kids-jeep-style-12... -> https://tinyurl.com/gurtoy-thunderx-jee
+2025-09-15 13:06:05,829 INFO: [SUCCESS] Row 14: https://tinyurl.com/gurtoy-thunderx-jee
+2025-09-15 13:06:06,830 INFO: [INFO] Processing row 15/33: https://thegurtoys.com/products/gurtoy-battery-pow...
+2025-09-15 13:06:07,465 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-battery-pow... -> https://tinyurl.com/gurtoy-battery-pow
+2025-09-15 13:06:07,466 INFO: [SUCCESS] Row 15: https://tinyurl.com/gurtoy-battery-pow
+2025-09-15 13:06:08,467 INFO: [INFO] Processing row 16/33: https://thegurtoys.com/products/gurtoy-kids-electr...
+2025-09-15 13:06:08,900 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:08,902 WARNING: [WARN] Row 16: Using original URL due to shortening failure
+2025-09-15 13:06:09,903 INFO: [INFO] Processing row 17/33: https://thegurtoys.com/products/gurtoy-bh-998-elec...
+2025-09-15 13:06:10,846 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-bh-998-elec... -> https://tinyurl.com/gurtoy-bh-998-electr
+2025-09-15 13:06:10,847 INFO: [SUCCESS] Row 17: https://tinyurl.com/gurtoy-bh-998-electr
+2025-09-15 13:06:11,848 INFO: [INFO] Processing row 18/33: https://thegurtoys.com/products/gurtoy-kids-ride-o...
+2025-09-15 13:06:13,391 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["The Alias format is invalid."]}
+2025-09-15 13:06:13,392 WARNING: [WARN] Row 18: Using original URL due to shortening failure
+2025-09-15 13:06:14,393 INFO: [INFO] Processing row 19/33: https://thegurtoys.com/products/gurtoy-r-dirt-plus...
+2025-09-15 13:06:14,839 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-r-dirt-plus... -> https://tinyurl.com/gurtoy-dirt-plus-50
+2025-09-15 13:06:14,841 INFO: [SUCCESS] Row 19: https://tinyurl.com/gurtoy-dirt-plus-50
+2025-09-15 13:06:15,843 INFO: [INFO] Processing row 20/33: https://thegurtoys.com/products/gurtoy-electric-ri...
+2025-09-15 13:06:16,273 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:16,274 WARNING: [WARN] Row 20: Using original URL due to shortening failure
+2025-09-15 13:06:17,276 INFO: [INFO] Processing row 21/33: https://thegurtoys.com/products/gurtoy-electric-ri...
+2025-09-15 13:06:17,708 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-electric-ri... -> https://tinyurl.com/gurtoy-mercedes-benz
+2025-09-15 13:06:17,708 INFO: [SUCCESS] Row 21: https://tinyurl.com/gurtoy-mercedes-benz
+2025-09-15 13:06:18,710 INFO: [INFO] Processing row 22/33: https://thegurtoys.com/products/gurtoy-r-dirt-plus...
+2025-09-15 13:06:19,139 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:19,141 WARNING: [WARN] Row 22: Using original URL due to shortening failure
+2025-09-15 13:06:20,142 INFO: [INFO] Processing row 23/33: https://thegurtoys.com/products/gurtoy-g63-electri...
+2025-09-15 13:06:20,572 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["The Alias format is invalid."]}
+2025-09-15 13:06:20,574 WARNING: [WARN] Row 23: Using original URL due to shortening failure
+2025-09-15 13:06:21,576 INFO: [INFO] Processing row 24/33: https://thegurtoys.com/products/gurtoy-kids-electr...
+2025-09-15 13:06:23,151 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:23,152 WARNING: [WARN] Row 24: Using original URL due to shortening failure
+2025-09-15 13:06:24,153 INFO: [INFO] Processing row 25/33: https://thegurtoys.com/products/gurtoy-r-dirt-plus...
+2025-09-15 13:06:24,566 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:24,568 WARNING: [WARN] Row 25: Using original URL due to shortening failure
+2025-09-15 13:06:25,570 INFO: [INFO] Processing row 26/33: https://thegurtoys.com/products/gurtoy-kids-electr...
+2025-09-15 13:06:25,928 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["Alias is not available."]}
+2025-09-15 13:06:25,929 WARNING: [WARN] Row 26: Using original URL due to shortening failure
+2025-09-15 13:06:26,930 INFO: [INFO] Processing row 27/33: https://thegurtoys.com/products/gurtoy-kp-906-elec...
+2025-09-15 13:06:27,333 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-kp-906-elec... -> https://tinyurl.com/gurtoy-kp-906-electr
+2025-09-15 13:06:27,335 INFO: [SUCCESS] Row 27: https://tinyurl.com/gurtoy-kp-906-electr
+2025-09-15 13:06:28,337 INFO: [INFO] Processing row 28/33: https://thegurtoys.com/products/gurtoy-luxury-elec...
+2025-09-15 13:06:28,867 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-luxury-elec... -> https://tinyurl.com/gurtoy-luxury-electr
+2025-09-15 13:06:28,869 INFO: [SUCCESS] Row 28: https://tinyurl.com/gurtoy-luxury-electr
+2025-09-15 13:06:29,871 INFO: [INFO] Processing row 29/33: https://thegurtoys.com/products/gurtoy-kids-r3-sup...
+2025-09-15 13:06:30,300 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-kids-r3-sup... -> https://tinyurl.com/gurtoy-kids-r3-super
+2025-09-15 13:06:30,301 INFO: [SUCCESS] Row 29: https://tinyurl.com/gurtoy-kids-r3-super
+2025-09-15 13:06:31,302 INFO: [INFO] Processing row 30/33: https://thegurtoys.com/products/gurtoy-kids-ride-o...
+2025-09-15 13:06:31,643 ERROR: [ERROR] API error 422: {"data":[],"code":5,"errors":["The Alias format is invalid."]}
+2025-09-15 13:06:31,646 WARNING: [WARN] Row 30: Using original URL due to shortening failure
+2025-09-15 13:06:32,647 INFO: [INFO] Processing row 31/33: https://thegurtoys.com/products/gurtoy-ride-on-jee...
+2025-09-15 13:06:33,477 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/gurtoy-ride-on-jee... -> https://tinyurl.com/gurtoy-44-ride-on-j
+2025-09-15 13:06:33,477 INFO: [SUCCESS] Row 31: https://tinyurl.com/gurtoy-44-ride-on-j
+2025-09-15 13:06:34,478 INFO: [INFO] Processing row 32/33: https://thegurtoys.com/products/john-deere-ride-on...
+2025-09-15 13:06:34,882 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/john-deere-ride-on... -> https://tinyurl.com/gurtoy-john-deere-ri
+2025-09-15 13:06:34,883 INFO: [SUCCESS] Row 32: https://tinyurl.com/gurtoy-john-deere-ri
+2025-09-15 13:06:35,884 INFO: [INFO] Processing row 33/33: https://thegurtoys.com/products/max-foldable-e-sco...
+2025-09-15 13:06:36,754 INFO: [SUCCESS] Shortened: https://thegurtoys.com/products/max-foldable-e-sco... -> https://tinyurl.com/foldable-e-scooter-f
+2025-09-15 13:06:36,754 INFO: [SUCCESS] Row 33: https://tinyurl.com/foldable-e-scooter-f
+2025-09-15 13:06:37,786 INFO: [SUMMARY] Processing complete!
+2025-09-15 13:06:37,787 INFO: [SUMMARY] Total URLs processed: 33
+2025-09-15 13:06:37,787 INFO: [SUMMARY] Successfully shortened: 20
+2025-09-15 13:06:37,787 INFO: [SUMMARY] Failed to shorten: 13
+2025-09-15 13:06:37,788 INFO: [SUMMARY] Output saved to: gurtoys_bikes_jeeps_scooters_clean_optimized - gurtoys_bikes_jeeps_scooters_clean_optimized.csv_with_short_urls.csv
+2025-09-15 13:06:37,788 INFO: [SUCCESS] URL shortening completed successfully!
